@@ -23,10 +23,10 @@ Implementação de algoritmos de métodos numéricos em Python (Jupyter Notebook
 
 ## Métodos de Interpolação
 
-- [ ] Interpolação via resolução de sistemas lineares
-- [ ] Interpolação polinomial via forma de Lagrange
-- [ ] Interpolação polinomial via forma de Newton
-- [ ] Interpolação inversa
+- [x] [Interpolação via resolução de sistemas lineares](Interpolation/LinearSystem.ipynb)
+- [x] [Interpolação polinomial via forma de Lagrange](Interpolation/Lagrange.ipynb)
+- [x] [Interpolação polinomial via forma de Newton](Interpolation/Newton.ipynb)
+- [x] [Interpolação inversa](Interpolation/InverseInterpolation.ipynb)
 
 ## Ajuste de Curvas
 
