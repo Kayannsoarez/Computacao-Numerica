@@ -15,11 +15,11 @@ Implementação de algoritmos de métodos numéricos em Python (Jupyter Notebook
 
 ## Sistemas de Equações Algébricas Lineares
 
-- [ ] [Método da eliminação de Gauss](Linear_Systems/Gauss.ipynb) (com pivoteamento parcial) — *falta o pivoteamento*
+- [x] [Método da eliminação de Gauss](Linear_Systems/Gauss.ipynb) (com pivoteamento parcial)
 - [x] [Método da eliminação de Gauss-Jordan](Linear_Systems/GaussJordan.ipynb)
-- [ ] [Método de fatoração LU](Linear_Systems/LUfactorization.ipynb) (com pivoteamento parcial) — *falta o pivoteamento*
-- [ ] Método de Gauss-Jacobi
-- [ ] Método de Gauss-Seidel
+- [x] [Método de fatoração LU](Linear_Systems/LUfactorization.ipynb) (com pivoteamento parcial)
+- [x] [Método de Gauss-Jacobi](Linear_Systems/GaussJacobi.ipynb)
+- [x] [Método de Gauss-Seidel](Linear_Systems/GaussSeidel.ipynb)
 
 ## Métodos de Interpolação
 
