@@ -2,8 +2,6 @@
 
 Algoritmos implementados na disciplina **TI0117 – Computação Numérica**, em Python (Jupyter Notebooks).
 
-**Legenda:** `[x]` implementado · `[ ]` a fazer
-
 ## 1. Raízes de Equações Algébricas Não-Lineares
 
 - [x] [Método da Bisseção](1_Nonlinear_Roots/Bisection.ipynb)
