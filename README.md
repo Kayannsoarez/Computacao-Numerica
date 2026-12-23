@@ -30,10 +30,10 @@ Implementação de algoritmos de métodos numéricos em Python (Jupyter Notebook
 
 ## Ajuste de Curvas
 
-- [ ] Mínimos quadrados linear
-- [ ] Mínimos quadrados polinomial
-- [ ] Mínimos quadrados não linear (Gauss-Newton)
-- [ ] Mínimos quadrados não linear (Levenberg-Marquardt)
+- [x] [Mínimos quadrados linear](Curve_Fitting/LinearLeastSquares.ipynb)
+- [x] [Mínimos quadrados polinomial](Curve_Fitting/PolynomialLeastSquares.ipynb)
+- [x] [Mínimos quadrados não linear (Gauss-Newton)](Curve_Fitting/GaussNewton.ipynb)
+- [x] [Mínimos quadrados não linear (Levenberg-Marquardt)](Curve_Fitting/LevenbergMarquardt.ipynb)
 
 ## Integração Numérica
 
