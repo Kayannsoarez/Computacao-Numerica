@@ -46,8 +46,8 @@ Implementação de algoritmos de métodos numéricos em Python (Jupyter Notebook
 
 ## Equações Diferenciais Ordinárias
 
-- [ ] Método de Euler explícito
-- [ ] Método de Euler implícito
-- [ ] Método de Heun (Euler melhorado, RK2)
-- [ ] Método de Runge-Kutta de 4ª ordem (RK4)
-- [ ] Método de Runge-Kutta com passo adaptativo (RKF45 ou Dormand-Prince)
+- [x] [Método de Euler explícito](Differential_Equations/ExplicitEuler.ipynb)
+- [x] [Método de Euler implícito](Differential_Equations/ImplicitEuler.ipynb)
+- [x] [Método de Heun (Euler melhorado, RK2)](Differential_Equations/Heun.ipynb)
+- [x] [Método de Runge-Kutta de 4ª ordem (RK4)](Differential_Equations/RungeKutta4.ipynb)
+- [x] [Método de Runge-Kutta com passo adaptativo (RKF45 ou Dormand-Prince)](Differential_Equations/AdaptiveRungeKutta.ipynb)
